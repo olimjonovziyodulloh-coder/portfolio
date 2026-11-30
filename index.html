@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Olimjonov Ziyodulloh — computer engineering student at Gachon University. Portfolio of accessible, responsive web projects.">
+  <meta name="theme-color" content="#0e0d0f">
+  <title>Olimjonov Ziyodulloh | Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="image" href="assets/profile.webp" fetchpriority="high">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=optional"></noscript>
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        document.documentElement.dataset.theme = saved === "light" ? "light" : "dark";
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+
+  <link rel="preload" as="style" href="style.css" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="style.css"></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">OZ<span>.</span></a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">ABOUT</a>
+        <a href="#skills">TOOLKIT</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+        <a class="nav-cta" href="https://github.com/olimjonovziyodulloh-coder" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+      </div>
+
+      <div class="nav-right">
+        <div class="theme-toggle-root" id="theme-toggle-root"></div>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <div class="web-thread" id="web-thread" aria-hidden="true">
+      <svg viewBox="0 0 28 1000" preserveAspectRatio="none">
+        <line class="thread-base" x1="14" y1="0" x2="14" y2="1000" />
+        <line class="thread-draw" id="thread-draw" x1="14" y1="0" x2="14" y2="1000" />
+      </svg>
+    </div>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-info">
+          <p class="eyebrow">Computer Engineering Student · Gachon University</p>
+          <h1>Olimjonov <span class="highlight">Ziyodulloh.</span></h1>
+          <p class="hero-copy">
+            I'm a Computer Engineering student at Gachon University. I build
+            accessible, responsive web pages — from plain HTML to React
+            components, REST APIs and Lighthouse audits. This site is the
+            running record of that work: every project links to its live demo
+            and its source.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="btn btn-secondary" href="https://github.com/olimjonovziyodulloh-coder" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="dot" aria-hidden="true"></i> Currently: React effects &amp; useEffect</span>
+            <span>Student ID 202537557</span>
+            <span>Gachon University, South Korea</span>
+          </div>
+        </div>
+
+        <div class="portrait-shell">
+          <div class="portrait-frame">
+            <picture>
+              <source srcset="assets/profile.webp" type="image/webp">
+              <img src="assets/profile.jpg" alt="Portrait of Olimjonov Ziyodulloh" width="800" height="600" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+          <div class="portrait-note">STUDENT PORTFOLIO</div>
+          <div class="portrait-index">PORTFOLIO / 2026</div>
+          <div class="speech-bubble" aria-hidden="true">Currently: React effects &amp; useEffect</div>
+          <div class="thwip" aria-hidden="true">Thwip!</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="currently">
+      <div class="wrap currently-inner">
+        <span class="currently-label">Currently</span>
+        <span>React effects &amp; the useEffect hook</span>
+        <span class="currently-sep" aria-hidden="true">·</span>
+        <span>Refining the MEBEL group project</span>
+        <span class="currently-sep" aria-hidden="true">·</span>
+        <span>Reading up on testing libraries</span>
+      </div>
+    </div>
+
+    <section class="content-section" id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">01 / About</p>
+            <h2 class="section-title">How I got<br>here.</h2>
+          </div>
+          <p class="section-desc">
+            Not a summary of skills. The actual path from a blank HTML file to
+            a React storefront, with the parts that went wrong along the way.
+          </p>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              I started knowing only basic HTML. These days I write semantic
+              markup by hand, call live APIs from the browser, and handle
+              loading and error states myself.
+            </p>
+            <p>
+              The part that changed how I think about code was the
+              <strong>accessibility audit</strong>: I had to take a deliberately
+              broken page, find every WCAG failure by keyboard and with a
+              screen reader, fix them, and re-measure until Accessibility, Best
+              Practices and SEO all reached 100. After that I stopped treating
+              accessibility as a final check.
+            </p>
+            <p>
+              The <strong>performance task</strong> was similar — measure first,
+              change one thing, measure again. Deferring scripts and shrinking
+              images did more than I expected. I still use that habit on every
+              page I ship.
+            </p>
+            <p>
+              These days I'm most interested in <strong>React</strong> (props,
+              hooks, effects) and in pages that stay fast and usable on a phone.
+              The group project, MEBEL, is where I'm applying all of it at once.
+            </p>
+          </div>
+
+          <div class="facts">
+            <div class="fact">
+              <small>Education</small>
+              <strong>Computer Engineering</strong>
+            </div>
+            <div class="fact">
+              <small>University</small>
+              <strong>Gachon University</strong>
+            </div>
+            <div class="fact">
+              <small>Main focus</small>
+              <strong>Front-end &amp; Accessibility</strong>
+            </div>
+            <div class="fact">
+              <small>Student ID</small>
+              <strong>202537557</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">02 / Toolkit</p>
+            <h2 class="section-title">Technologies &amp;<br>tools.</h2>
+          </div>
+          <p class="section-desc">
+            A growing toolkit from the course: from document structure to
+            client-side APIs, accessibility and deployment.
+          </p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <article class="skill">
+            <span class="num">01 / MARKUP</span>
+            <h3>Semantic HTML</h3>
+            <p>Landmarks, forms, metadata</p>
+          </article>
+          <article class="skill">
+            <span class="num">02 / STYLING</span>
+            <h3>Responsive CSS</h3>
+            <p>Grid, flexbox, variables</p>
+          </article>
+          <article class="skill">
+            <span class="num">03 / SCRIPTING</span>
+            <h3>JavaScript</h3>
+            <p>DOM, events, validation</p>
+          </article>
+          <article class="skill">
+            <span class="num">04 / DATA</span>
+            <h3>REST APIs</h3>
+            <p>Fetch, JSON, error states</p>
+          </article>
+          <article class="skill">
+            <span class="num">05 / QUALITY</span>
+            <h3>Accessibility</h3>
+            <p>WCAG, ARIA, focus order</p>
+          </article>
+          <article class="skill">
+            <span class="num">06 / SPEED</span>
+            <h3>Performance</h3>
+            <p>Lighthouse, image weight</p>
+          </article>
+          <article class="skill">
+            <span class="num">07 / VERSIONING</span>
+            <h3>Git</h3>
+            <p>Branches, commits, merges</p>
+          </article>
+          <article class="skill">
+            <span class="num">08 / DEPLOYMENT</span>
+            <h3>GitHub Pages</h3>
+            <p>Static hosting, custom 404</p>
+          </article>
+          <article class="skill">
+            <span class="num">09 / UI</span>
+            <h3>React</h3>
+            <p>Components, props, hooks</p>
+          </article>
+          <article class="skill">
+            <span class="num">10 / BUILD</span>
+            <h3>Vite</h3>
+            <p>Dev server, production build</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="timeline">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">03 / Timeline</p>
+            <h2 class="section-title">Learning<br>timeline.</h2>
+          </div>
+          <p class="section-desc">
+            The path from a blank HTML file to a React storefront. Each row is a
+            real deliverable that is still live on GitHub Pages.
+          </p>
+        </div>
+
+        <ol class="timeline reveal">
+          <li class="timeline-item">
+            <span class="timeline-week">01–02</span>
+            <div class="timeline-body">
+              <h3>HTML structure &amp; semantics</h3>
+              <p>Headings, lists, figures, forms and ARIA basics. The first pages I ever shipped.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-week">03–04</span>
+            <div class="timeline-body">
+              <h3>CSS layout</h3>
+              <p>Flexbox, grid, responsive breakpoints and the Iron Man / Spider-Man theme I still reuse.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-week">05–06</span>
+            <div class="timeline-body">
+              <h3>JavaScript &amp; the DOM</h3>
+              <p>Events, validation, and the first API calls. Book Search came out of this block.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-week">09</span>
+            <div class="timeline-body">
+              <h3>Accessibility &amp; performance audits</h3>
+              <p>WCAG fixes, focus styles, Lighthouse scores to 100. The audit that changed my habits.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-week">10–11</span>
+            <div class="timeline-body">
+              <h3>React &amp; components</h3>
+              <p>Props, lists with keys, hooks, localStorage. Student Directory, Portfolio Gallery and React Lab.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-week">12</span>
+            <div class="timeline-body">
+              <h3>State &amp; effects</h3>
+              <p>useState, derived values, useEffect with cleanup and AbortController. Shopping cart and the group project.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="content-section" id="projects">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">04 / Selected work</p>
+            <h2 class="section-title">Projects &amp;<br>experiments.</h2>
+          </div>
+          <p class="section-desc">
+            The first card is the group project, MEBEL, which I led the
+            catalogue and cart for. The rest are course deliverables, all
+            live on GitHub Pages with public source. The grid is a React
+            component: search, filters and the details dialog run on state,
+            and the chosen filter is saved in localStorage.
+          </p>
+        </div>
+
+        <div class="projects reveal" id="projects-root">
+          <noscript>
+            <p class="projects-fallback">
+              The interactive project grid needs JavaScript. Direct links:
+              <a href="https://olimjonovziyodulloh-coder.github.io/webpro-book-search/">Book Search</a>,
+              <a href="https://olimjonovziyodulloh-coder.github.io/task11/">Student Directory</a>,
+              <a href="https://olimjonovziyodulloh-coder.github.io/portfolio-gallery/">Portfolio Gallery</a>,
+              <a href="https://olimjonovziyodulloh-coder.github.io/react-lab/">React Lab</a>,
+              <a href="../index.html">Course archive</a>,
+              <a href="../group-project/">MEBEL group project</a>.
+            </p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="learning">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">05 / Lessons</p>
+            <h2 class="section-title">Things I got<br>wrong first.</h2>
+          </div>
+          <p class="section-desc">
+            Not a skill list. The mistakes that cost me an afternoon, and what
+            I do differently now.
+          </p>
+        </div>
+
+        <div class="learning-box reveal">
+          <div>
+            <p class="section-kicker">Current focus</p>
+            <h3>React effects, done carefully.</h3>
+            <p>
+              useEffect looks simple and isn't. I'm spending extra time on
+              dependency arrays, cleanup functions and AbortController so I
+              stop leaking timers and stale requests.
+            </p>
+          </div>
+          <div class="learning-list">
+            <div class="learning-item">A missing form label breaks the whole form for a screen-reader user — not a polish issue.</div>
+            <div class="learning-item">Measure before optimizing. The accessibility and performance audits both started with Lighthouse, not guesses.</div>
+            <div class="learning-item">Derived values belong in the render. Storing them in state just creates a second source of truth.</div>
+            <div class="learning-item">Effects need cleanup. An interval without clearInterval keeps running after unmount.</div>
+            <div class="learning-item">Ship early, fix live. GitHub Pages makes a broken link visible to everyone, which is motivating.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="contact">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div>
+            <p class="section-kicker">06 / Get in touch</p>
+            <h2>Have an idea or an opportunity?</h2>
+            <p>
+              I'm a student, so I'm not taking paid work yet — but I'm happy
+              to talk about the course, a project, or a study group. GitHub is
+              the fastest way to reach me.
+            </p>
+          </div>
+          <a class="contact-btn" href="https://github.com/olimjonovziyodulloh-coder" target="_blank" rel="noopener noreferrer">Find me on GitHub ↗</a>
+
+          <div class="contact-form-wrap" id="contact-form-root"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <script>
+    (function () {
+      var menu = document.getElementById("menu-btn");
+      var links = document.getElementById("nav-links");
+
+      menu.addEventListener("click", function () {
+        var open = links.classList.toggle("open");
+        menu.setAttribute("aria-expanded", String(open));
+      });
+
+      links.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          links.classList.remove("open");
+          menu.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          links.classList.remove("open");
+          menu.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      if ("IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll(".reveal").forEach(function (element) {
+          observer.observe(element);
+        });
+      } else {
+        document.querySelectorAll(".reveal").forEach(function (element) {
+          element.classList.add("visible");
+        });
+      }
+    })();
+
+    /* ---- comic web thread: draw on scroll + section highlight ---- */
+    (function () {
+      var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var thread = document.getElementById("web-thread");
+      var draw = document.getElementById("thread-draw");
+      var main = document.getElementById("main");
+      if (!thread || !draw || !main) return;
+
+      function layoutThread() {
+        requestAnimationFrame(function () {
+          var offsets = [];
+          document.querySelectorAll("section.content-section").forEach(function (sec) {
+            offsets.push(sec.offsetTop);
+          });
+          var svg = thread.querySelector("svg");
+          svg.setAttribute("viewBox", "0 0 28 1000");
+          draw.setAttribute("y2", "1000");
+          var base = thread.querySelector(".thread-base");
+          base.setAttribute("y2", "1000");
+          var total = document.documentElement.scrollHeight;
+          draw.style.strokeDasharray = total;
+          draw.style.strokeDashoffset = total;
+          thread.querySelectorAll(".web-node").forEach(function (n) { n.remove(); });
+          offsets.forEach(function (top) {
+            var node = document.createElement("span");
+            node.className = "web-node";
+            node.innerHTML = '<svg viewBox="0 0 18 18"><g fill="none" stroke="#d9141b" stroke-width="1.6"><circle cx="9" cy="9" r="7"/><path d="M9 2 L9 16 M2 9 L16 9 M4 4 L14 14 M14 4 L4 14"/></g></svg>';
+            node.style.top = top + "px";
+            thread.appendChild(node);
+          });
+        });
+      }
+
+      var ticking = false;
+      function updateThread() {
+        if (reduced || ticking) return;
+        ticking = true;
+        requestAnimationFrame(function () {
+          ticking = false;
+          var scrollY = window.scrollY || window.pageYOffset;
+          var mainTop = main.getBoundingClientRect().top + scrollY;
+          var mainH = document.documentElement.scrollHeight;
+          var vh = window.innerHeight;
+          var progress = (scrollY + vh * 0.4 - mainTop) / mainH;
+          progress = Math.max(0, Math.min(1, progress));
+          draw.style.strokeDashoffset = mainH * (1 - progress);
+
+          var current = null;
+          document.querySelectorAll("section.content-section").forEach(function (sec) {
+            var r = sec.getBoundingClientRect();
+            if (r.top <= vh * 0.35) current = sec.id;
+          });
+          document.querySelectorAll(".nav-links a").forEach(function (a) {
+            var href = a.getAttribute("href") || "";
+            a.classList.toggle("active-section", href === "#" + current);
+          });
+        });
+      }
+
+      function runLayout() { layoutThread(); updateThread(); }
+      if (document.readyState === "complete") {
+        runLayout();
+      } else {
+        window.addEventListener("load", runLayout);
+      }
+      window.addEventListener("resize", function () { layoutThread(); updateThread(); });
+      window.addEventListener("scroll", updateThread, { passive: true });
+
+      /* cursor trail (desktop, non-touch) */
+      var canHover = window.matchMedia("(hover: hover)").matches;
+      if (!reduced && canHover) {
+        var last = 0;
+        document.addEventListener("mousemove", function (e) {
+          var now = Date.now();
+          if (now - last < 40) return;
+          last = now;
+          var t = document.createElement("span");
+          t.className = "web-trail";
+          t.innerHTML = '<svg viewBox="0 0 14 14"><path d="M7 1 L7 13 M1 7 L13 7" stroke="#d9141b" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>';
+          t.style.left = e.clientX + "px";
+          t.style.top = e.clientY + "px";
+          document.body.appendChild(t);
+          setTimeout(function () { t.style.transition = "opacity 400ms ease, transform 400ms ease"; t.style.opacity = "0"; t.style.transform = "translate(-50%,-50%) scale(0.4)"; }, 10);
+          setTimeout(function () { if (t.parentNode) t.parentNode.removeChild(t); }, 420);
+        });
+      }
+    })();
+  </script>
+
+  <!-- React 18 (UMD) powers the project grid and the theme switch. -->
+  <script defer src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
